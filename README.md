@@ -3,9 +3,9 @@
 CSC649 group project. Citizens upload a road photo and a location; a YOLO model detects potholes; reports are merged, prioritised and shown to the authority in a dashboard, with an optional Telegram notification.
 
 **Group members:**
-AZZALEA BINTI ABD RAZAK
-NUR IMAN AMIRA BINTI SHAMSULHUDA
-SYAFIQAH BINTI SUHAIMI
+1. AZZALEA BINTI ABD RAZAK
+2. NUR IMAN AMIRA BINTI SHAMSULHUDA
+3. SYAFIQAH BINTI SUHAIMI
 
 ## Features
 - Pothole detection (YOLOv8s, single class) with confidence slider and a 2D severity estimate
